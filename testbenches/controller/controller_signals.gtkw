@@ -1,0 +1,96 @@
+[*]
+[*] GTKWave Analyzer v3.3.100 (w)1999-2019 BSI
+[*] Tue Oct 14 09:25:47 2025
+[*]
+[dumpfile] "D:\Projects\project_files\RISC-V_Multi_Cycle_CPU\testbenches\controller\controller_tb.vcd"
+[dumpfile_mtime] "Tue Oct 14 09:16:05 2025"
+[dumpfile_size] 2264
+[savefile] "D:\Projects\project_files\RISC-V_Multi_Cycle_CPU\testbenches\controller\controller_signals.gtkw"
+[timestart] 0
+[size] 1920 1009
+[pos] 1677 -243
+*-4.041321 10 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] controller_tb.
+[sst_width] 42
+[signals_width] 174
+[sst_expanded] 0
+[sst_vpaned_height] 297
+@28
+controller_tb.dut.i_clk
+controller_tb.dut.i_rst
+@200
+-
+@24
+[color] 6
+controller_tb.dut.RESET
+[color] 6
+controller_tb.dut.IF
+[color] 6
+controller_tb.dut.ID
+[color] 6
+controller_tb.dut.EX
+[color] 6
+controller_tb.dut.MEM
+[color] 6
+controller_tb.dut.WB
+@200
+-
+@24
+[color] 2
+controller_tb.dut.current_state[2:0]
+@c00024
+[color] 1
+controller_tb.dut.next_state[2:0]
+@28
+(0)controller_tb.dut.next_state[2:0]
+(1)controller_tb.dut.next_state[2:0]
+(2)controller_tb.dut.next_state[2:0]
+@1401200
+-group_end
+@200
+-
+@22
+[color] 3
+controller_tb.dut.i_inst[31:0]
+@c00028
+[color] 3
+controller_tb.dut.opcode[6:0]
+@28
+(0)controller_tb.dut.opcode[6:0]
+(1)controller_tb.dut.opcode[6:0]
+(2)controller_tb.dut.opcode[6:0]
+(3)controller_tb.dut.opcode[6:0]
+(4)controller_tb.dut.opcode[6:0]
+(5)controller_tb.dut.opcode[6:0]
+(6)controller_tb.dut.opcode[6:0]
+@1401200
+-group_end
+@200
+-
+@28
+controller_tb.dut.o_branch
+@200
+-
+@28
+controller_tb.dut.o_result_mux[1:0]
+@200
+-
+@28
+[color] 3
+controller_tb.dut.o_branch_op[2:0]
+@200
+-
+@28
+controller_tb.dut.o_mem_write
+@200
+-
+@28
+controller_tb.dut.o_alu_src_a
+controller_tb.dut.o_alu_src_b
+@200
+-
+@22
+[color] 3
+controller_tb.dut.o_alu_op[5:0]
+[pattern_trace] 1
+[pattern_trace] 0

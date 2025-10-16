@@ -1,6 +1,8 @@
 Reference_AI/
-waveforms/
-Synthesis/
+synthesis/
+RISC-V_Multi_Cycle_CPU.code-workspace
+waveforms/reports/
 Resources.sh
+debug.gtkw
 *.swp
 *.png

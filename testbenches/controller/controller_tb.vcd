@@ -1,0 +1,196 @@
+$date
+	Tue Oct 14 14:46:05 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ns
+$end
+$scope module controller_tb $end
+$var wire 1 ! stall $end
+$var wire 2 " result_mux [1:0] $end
+$var wire 1 # reg_write $end
+$var wire 1 $ mem_write $end
+$var wire 3 % branch_op [2:0] $end
+$var wire 1 & branch $end
+$var wire 1 ' alu_src_b $end
+$var wire 1 ( alu_src_a $end
+$var wire 6 ) alu_op [5:0] $end
+$var reg 1 * clk $end
+$var reg 32 + inst [31:0] $end
+$var reg 1 , rst $end
+$scope module dut $end
+$var wire 1 * i_clk $end
+$var wire 32 - i_inst [31:0] $end
+$var wire 1 , i_rst $end
+$var wire 7 . opcode [6:0] $end
+$var wire 7 / funct_7 [6:0] $end
+$var wire 3 0 funct_3 [2:0] $end
+$var parameter 3 1 EX $end
+$var parameter 3 2 ID $end
+$var parameter 3 3 IF $end
+$var parameter 3 4 MEM $end
+$var parameter 3 5 RESET $end
+$var parameter 3 6 WB $end
+$var reg 3 7 current_state [2:0] $end
+$var reg 3 8 next_state [2:0] $end
+$var reg 6 9 o_alu_op [5:0] $end
+$var reg 1 ( o_alu_src_a $end
+$var reg 1 ' o_alu_src_b $end
+$var reg 1 & o_branch $end
+$var reg 3 : o_branch_op [2:0] $end
+$var reg 1 $ o_mem_write $end
+$var reg 1 # o_reg_write $end
+$var reg 2 ; o_result_mux [1:0] $end
+$var reg 1 ! o_stall $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b100 6
+b111 5
+b11 4
+b0 3
+b1 2
+b10 1
+$end
+#0
+$dumpvars
+b0 ;
+b0 :
+b11001 9
+b0 8
+b111 7
+b0 0
+b0 /
+b0 .
+b0 -
+1,
+b0 +
+0*
+b11001 )
+0(
+0'
+0&
+b0 %
+0$
+0#
+b0 "
+1!
+$end
+#5
+b1 8
+b0 7
+0#
+1'
+b11 0
+b110111 .
+b1111011001010110111 +
+b1111011001010110111 -
+0,
+1*
+#10
+0*
+#15
+b10 8
+b1 7
+1*
+#20
+0*
+#25
+0!
+1#
+b0 8
+b10 7
+1*
+#30
+0*
+#35
+b0 7
+b1 8
+0#
+1!
+b10 "
+b10 ;
+1'
+b11 .
+1*
+b1011100010011011100000011 +
+b1011100010011011100000011 -
+#40
+0*
+#45
+b10 8
+b1 7
+1*
+#50
+0*
+#55
+b11 8
+b10 7
+1*
+#60
+0*
+#65
+b100 8
+b11 7
+1*
+#70
+0*
+#75
+0!
+b0 8
+1#
+b100 7
+1*
+#80
+0*
+#85
+b1 8
+b0 7
+0#
+1!
+1'
+b0 "
+b0 ;
+b10 0
+b100011 .
+1*
+b111000010010101110100011 +
+b111000010010101110100011 -
+#90
+0*
+#95
+b10 8
+b1 7
+1*
+#100
+0*
+#105
+b11 8
+b10 7
+1*
+#110
+0*
+#115
+0!
+1$
+b0 8
+b11 7
+1*
+#120
+0*
+#125
+b1 8
+0$
+1!
+b0 7
+1*
+#130
+0*
+#135
+b10 8
+b1 7
+1*
